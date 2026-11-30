@@ -5,7 +5,7 @@
 ### Featured Projects
 - [Internet Radio](https://github.com/armanmaurya/InternetRadio/): Stream Radio all around the world.
 - [Archiv](https://github.com/armanmaurya/Archiv/): Document Manager with tags and Scanner.
-- [Arithmetic](https://github.com/armanmaurya/arithmetic): Flutter to track money lent and borrowed
+- [Arithmetic](https://github.com/armanmaurya/arithmetic): Hightly customisable calculator for Desktop
 
 ### Libraries & Tools
 - [readcsv](https://github.com/armanmaurya/readcsv/): A CLI tool to print CSV files in formatted form
